@@ -1,45 +1,46 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=4">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=4">
-  <img alt="Nikhil Kumar Panigrahi — Backend Developer & ML Engineer" src="assets/header-light.svg?v=4">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=6">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=6">
+  <img alt="Nikhil Kumar Panigrahi — Backend & Systems Engineer" src="assets/header-light.svg?v=6">
 </picture>
 
 ```yaml
 # hey, thanks for stopping by 👋
 name:        Nikhil Kumar Panigrahi
 role:        Backend & Systems Engineer
-location:    Hyderabad, India
-education:   B.Tech CSE @ KL University (CGPA 9.7 / 10.0)
+location:    Hyderabad, India (open to relocation)
+education:   B.Tech CSE @ KL University (CGPA 9.78 / 10)
 
 currently:
-  focus:     Distributed Systems, Open Source & DSA
-  stack:     [Python, Rust, FastAPI, Django REST, PostgreSQL, Redis]
+  focus:     Backend systems, open source (Oppia Android), LLM apps
+  stack:     [Python, Rust, FastAPI, Django REST, PostgreSQL, MongoDB, Redis]
 
 previously:
-  - Backend Developer Intern @ WhatBytes
-  - AI/ML Virtual Intern @ Infosys Springboard
-  - 7 Merged PRs @ Oppia Android & freeCodeCamp
+  - Backend Developer Intern @ WhatBytes (Jun 2026 – Sep 2026)
+  - AI/ML Virtual Intern @ Infosys Springboard (Sep 2025 – Nov 2025)
 
-open_to:     Backend, Systems & Software Engineering Roles
+open_to:     Backend and software engineering internships & full-time roles
 ```
 
 ---
 
-## ⚡ Highlights
+## Highlights
 
-- 🎓 **9.7 / 10.0 CGPA** in Computer Science & Engineering at KL University
-- 🌐 **7 Merged PRs** in global open-source codebases (**Oppia Android** & **freeCodeCamp**)
-- 🏆 **2nd Runner-Up (Top 3 Nationally)** out of 10,000+ participants — MongoDB Smart Bridge Hack N Go
-- 🧠 **350+ DSA Problems Solved** across all platforms
-- 📜 **Certified**: MongoDB Associate Developer, MongoDB Associate DBA, Automation Anywhere GC
+- **1st Place**, Code for Change National Hackathon (MongoDB), built in 24 hours with a team of 4
+- **2nd Runner-Up**, MongoDB SmartBridge National Hackathon, top 3 out of 10,000+ participants
+- **7 merged PRs** in Oppia Android, and I review PRs from other contributors there
+- **1 merged PR** in freeCodeCamp
+- **CGPA 9.78 / 10** in Computer Science and Engineering at KL University
+- **Certified:** MongoDB Associate Developer, MongoDB Associate DBA
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-1F2937?style=for-the-badge&logo=python&logoColor=3776AB)
 ![Java](https://img.shields.io/badge/Java-1F2937?style=for-the-badge&logo=openjdk&logoColor=FFFFFF)
 ![Kotlin](https://img.shields.io/badge/Kotlin-1F2937?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
+![Rust](https://img.shields.io/badge/Rust-1F2937?style=for-the-badge&logo=rust&logoColor=FFFFFF)
 ![Django](https://img.shields.io/badge/Django_REST-1F2937?style=for-the-badge&logo=django&logoColor=44B78B)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1F2937?style=for-the-badge&logo=fastapi&logoColor=009688)
 ![Flask](https://img.shields.io/badge/Flask-1F2937?style=for-the-badge&logo=flask&logoColor=FFFFFF)
@@ -51,64 +52,70 @@ open_to:     Backend, Systems & Software Engineering Roles
 
 ---
 
-## 🌟 Open Source Contributions (7 Merged PRs)
+## Experience
 
-### [Oppia Android](https://github.com/oppia/oppia-android) *(CLAM Team — 6 Merged PRs)*
-- **[PR #6450](https://github.com/oppia/oppia-android/pull/6450)** — Enforced lesson conversion compatibility validation in **Bazel CI & GitHub Actions** build pipelines.
-- **[PR #6454](https://github.com/oppia/oppia-android/pull/6454)** — Authored Kotlin unit test suites using **Robolectric** with **98% branch coverage** for audio language selection.
-- **[PR #6198](https://github.com/oppia/oppia-android/pull/6198)** — Forced LTR alignment for legal docs (Terms & Privacy Policy) in RTL locales.
-- **[PR #6175](https://github.com/oppia/oppia-android/pull/6175)** — Async testing and state persistence verification for `AsyncResultSubject`.
-- **[PR #6144](https://github.com/oppia/oppia-android/pull/6144)** — Built transparent image detection and math tag regex parsing.
-- **[PR #6121](https://github.com/oppia/oppia-android/pull/6121)** — Unit testing for `ProfileManagementController` database wipe operations.
+**Backend Developer Intern, WhatBytes** · `Jun 2026 – Sep 2026` · Hyderabad
+- Built REST APIs with Django REST Framework and PostgreSQL for a fleet and construction management product: GPS-geofenced attendance, trip lifecycle and fuel tracking.
+- Traced slow endpoints to N+1 queries; rewriting them and adding indexes cut response times by **35%**.
+- Built role-based access control for **6 user roles**, with JWT login and OTP verification.
+- Wrote **12+ database migrations** and took part in design discussions and code reviews.
 
-### [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) *(Global Curriculum Contributor)*
-- **[PR #63866](https://github.com/freeCodeCamp/freeCodeCamp/pull/63866)** — Authored interactive Java OOP curriculum modules (inheritance, polymorphism, interfaces) deployed to **10M+ global learners**.
-
----
-
-## 💼 Experience
-
-**Backend Developer Intern — WhatBytes** · `Jun 2026 – Sep 2026`
-- Built production REST APIs for a fleet and construction management platform: GPS-geofenced attendance, trip lifecycle, and fuel tracking using **Django REST Framework (DRF)** and **PostgreSQL**.
-- Implemented **JWT + OTP** authentication and Role-Based Access Control (RBAC) across **6 distinct user roles**.
-- Authored **12+ database migrations** and eliminated redundant N+1 queries, improving API response times by **35%** (maintaining sub-100ms response times).
-
-**AI / ML Virtual Intern — Infosys Springboard** · `Sep 2025 – Nov 2025`
-- Shipped an automated OCR + ML pipeline for Aadhaar identity screening: **85% classification accuracy**, reducing manual review time by **60%** across 200+ documents.
-- Deployed trained Scikit-learn models behind stateless **Flask REST APIs** for real-time and batch verification.
+**AI/ML Intern (Virtual), Infosys Springboard** · `Sep 2025 – Nov 2025` · Remote
+- Built a YOLOv8 and Tesseract OCR pipeline that flags edited Aadhaar cards with **85% accuracy** on 200+ samples.
+- Served the model through a Flask API so reviewers could use it, cutting manual review time by **60%**.
 
 ---
 
-## 🚀 Selected Projects
+## Open Source
 
-- **[ProofFace](https://github.com/nikhilkumarpanigrahi/proofFace)** — *Cryptographic Visual Provenance & Face Integrity Engine*
-  - Built with a pure **Rust** core and anchored to a **Polygon Amoy** smart contract ([`0x647a...3170`](https://amoy.polygonscan.com/address/0x647a132b73b19fcbbc19d789a2af25238afa3170)).
-  - Filters spoofing via ISO/IEC 30107 compliant skin-ratio tests (≥18%), canonicalizes metadata with **RFC-8785 (JCS)**, and commits Keccak-256 state proofs on-chain. Verified across 30 unit & E2E tests.
+### [Oppia Android](https://github.com/oppia/oppia-android) · 7 merged PRs
+- **[PR #6573](https://github.com/oppia/oppia-android/pull/6573)** Fixed a code coverage failure after the Kotlin 1.9 upgrade with a new test (66.67% to 86.67%).
+- **[PR #6450](https://github.com/oppia/oppia-android/pull/6450)** Added a CI check (Bazel and GitHub Actions) that catches broken lessons before release.
+- **[PR #6454](https://github.com/oppia/oppia-android/pull/6454)** Wrote Robolectric unit tests for audio language selection, with 98% branch coverage.
+- **[PR #6198](https://github.com/oppia/oppia-android/pull/6198)** Kept Terms and Privacy Policy pages left-to-right in right-to-left languages.
+- **[PR #6175](https://github.com/oppia/oppia-android/pull/6175)** Added async tests and state persistence checks for `AsyncResultSubject`.
+- **[PR #6144](https://github.com/oppia/oppia-android/pull/6144)** Added transparent image detection and regex parsing for math tags.
+- **[PR #6121](https://github.com/oppia/oppia-android/pull/6121)** Added tests for `ProfileManagementController` database wipe operations.
 
-- **[CompanyMind](https://github.com/nikhilkumarpanigrahi/Companymind)** — *Hybrid Semantic Search & Enterprise RAG Platform* — [Live Demo](https://companymind-web.onrender.com/)
-  - 🏆 **2nd Runner-Up — MongoDB Smart Bridge Hack N Go (Top 3 of 10,000+ participants)**
-  - Indexes 2,000+ enterprise documents with hybrid retrieval (MongoDB Atlas Vector Search + keyword indexing with Reciprocal Rank Fusion).
-  - FastAPI + Groq Llama 3 with SSE streaming; cached query responses **< 1 ms**, hybrid retrieval **< 200 ms**.
+I also review pull requests from other contributors.
 
-- **[Assistly](https://github.com/nikhilkumarpanigrahi/Assistly)** — *Community Care & Volunteer Coordination Platform* — [Live Demo](https://assistly-oojv.onrender.com)
-  - Volunteer routing platform serving **100+ active users**.
-  - Built with Flask, React.js, and Cloud Firestore real-time listeners for live request status updates, with stateless JWT + 3-tier RBAC.
-
-- **[Aadhaar Fraud Detection](https://github.com/nikhilkumarpanigrahi/AI-BASED-FRAUD-DETECTTION-SYSTEM-USING-UID-AADHAAR)** — *Automated Identity Verification*
-  - End-to-end OCR and anomaly detection pipeline using Tesseract and Scikit-learn with 85% accuracy over 200+ identity cards.
+### [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) · 1 merged PR
+- **[PR #63866](https://github.com/freeCodeCamp/freeCodeCamp/pull/63866)** Added interactive code editors to the Java class inheritance lesson.
 
 ---
 
-## 🏆 Certifications
+## Projects
 
-- 🏆 **2nd Runner-Up (Top 3 Nationally)** — MongoDB Smart Bridge Hack N Go National Hackathon
-- 📜 **MongoDB Certified Associate Developer**
-- 📜 **MongoDB Certified Associate DBA**
-- 📜 **Automation Anywhere Certified Advanced RPA Specialist (GC)**
-- 📜 **AI / ML Specialist** — Infosys Springboard
+**[SkyClear](https://github.com/saimanoharigodavarty/SkyClear)**: Drone flight clearance app · Python, FastAPI, MongoDB
+- **1st Place**, Code for Change National Hackathon (MongoDB), built in 24 hours by a team of 4.
+- JWT login with refresh tokens, OTP and rate limiting, plus live alerts using MongoDB change streams.
+- Fixed rules make the safety call and the LLM only explains it, so it gave no wrong safe-to-fly answer in 32 tests.
+- Load tested at **390 requests per second** with 200 concurrent users and no errors.
+
+**[CompanyMind](https://github.com/nikhilkumarpanigrahi/Companymind)**: Document search with an LLM · FastAPI, MongoDB Atlas, Llama 3 · [Live Demo](https://companymind-web.onrender.com/)
+- **2nd Runner-Up**, MongoDB SmartBridge National Hackathon, top 3 out of 10,000+ participants.
+- Searches 2,000+ documents with vector and keyword search, merged with Reciprocal Rank Fusion.
+- Answers stream over SSE; repeat questions return from cache in under 1 ms.
+
+**[ProofFace](https://github.com/nikhilkumarpanigrahi/proofFace)**: Photo tamper detection · Rust, ONNX, Polygon
+- Rust CLI that detects a face, finds the photo online, and logs its Keccak-256 hash on Polygon Amoy ([contract](https://amoy.polygonscan.com/address/0x647a132b73b19fcbbc19d789a2af25238afa3170)) so later edits are caught.
+- Covered by 30 unit and end-to-end tests.
+
+**[Assistly](https://github.com/nikhilkumarpanigrahi/Assistly)**: Volunteer coordination platform · Flask, React, Cloud Firestore · [Live Demo](https://assistly-oojv.onrender.com)
+- Routes help requests to volunteers, with live status updates through Firestore listeners.
+- JWT login with 3 user roles; used by 100+ people.
 
 ---
 
-## 📬 Connect With Me
+## Certifications
 
-Find me on [GitHub](https://github.com/nikhilkumarpanigrahi) · [LinkedIn](https://www.linkedin.com/in/nikhilkumarpanigrahi) · [Email](mailto:nikhilkumarpanigrahi29@gmail.com) · [Book a 1:1 Call](https://cal.com/nikhilkumarpanigrahi) · [LeetCode](https://leetcode.com/Nikhil_162) · [CodeChef](https://www.codechef.com/users/free_flies_92) · [Codeforces](https://codeforces.com/profile/nomort0002)
+- MongoDB Certified Associate Developer
+- MongoDB Certified Associate DBA
+- Automation Anywhere Certified Advanced RPA Specialist
+- AI/ML Specialist, Infosys Springboard
+
+---
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/nikhilkumarpanigrahi) · [Email](mailto:nikhilkumarpanigrahi29@gmail.com) · [Portfolio](https://nikhilkumarpanigrahi.github.io/portfolio/) · [Book a call](https://cal.com/nikhilkumarpanigrahi) · [LeetCode](https://leetcode.com/Nikhil_162) · [CodeChef](https://www.codechef.com/users/free_flies_92) · [Codeforces](https://codeforces.com/profile/nomort0002)
